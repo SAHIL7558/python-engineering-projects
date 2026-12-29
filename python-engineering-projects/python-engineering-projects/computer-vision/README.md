@@ -2,12 +2,12 @@
 
 Four Python/OpenCV labs exploring feature extraction, correspondence filtering, planar registration and image blending.
 
-| Script | Lab | Purpose |
-| --- | --- | --- |
-| `feature_detection.py` | 7 | SIFT and ORB keypoints, descriptors and descriptor plot |
-| `feature_matching.py` | 8 | Brute-force/FLANN matching, distance and ratio filters, symmetry comparison |
-| `homography.py` | 9 | Compare RANSAC homographies with and without spatial keypoint filtering |
-| `image_stitching.py` | 10 | Warp image pairs and compare simple averaging with linear feathering |
+| Script | Purpose |
+| --- | --- |
+| `feature_detection.py` | SIFT and ORB keypoints, descriptors and descriptor plot |
+| `feature_matching.py` | Brute-force/FLANN matching, distance and ratio filters, symmetry comparison |
+| `homography.py` | Compare RANSAC homographies with and without spatial keypoint filtering |
+| `image_stitching.py` | Warp image pairs and compare simple averaging with linear feathering |
 
 ## Run
 
