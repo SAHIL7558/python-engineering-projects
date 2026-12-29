@@ -27,6 +27,6 @@ The spatial filter ranges in the homography script are specific to the original 
 
 ## Reported results
 
-The Lab 8 report recorded 8,324 raw SIFT brute-force matches and 126 ratio-filtered candidates on the pre/post-disaster image pair. This does not establish that all remaining matches were correct. Lab 10 separately used ordinary overlapping photos, rather than the satellite dataset.
+`feature_detection.py` report recorded 8,324 raw SIFT brute-force matches and 126 ratio-filtered candidates on the pre/post-disaster image pair. This does not establish that all remaining matches were correct.  `image_stitching.py` separately used ordinary overlapping photos, rather than the satellite dataset.
 
 The final plots and images from the original run were not provided with the scripts. Add your own approved sample images or rerun the scripts with inputs that you are permitted to distribute.
