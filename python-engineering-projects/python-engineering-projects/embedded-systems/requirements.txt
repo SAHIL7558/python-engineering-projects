@@ -1,0 +1,2 @@
+RPi.GPIO
+# The joystick task also needs the external ADCDevice course module.
