@@ -6,7 +6,7 @@ Comparison of keypoints detected using SIFT and ORB.
 
 | SIFT | ORB |
 | --- | --- |
-| ![SIFT keypoints](sift_keypoints.PNG) | ![ORB](results/orb_keypoints.png) |
+| ![SIFT](sift_keypoints.PNG) | ![ORB](orb_keypoints.png) |
 
 ### Feature Matching (`feature_matching.py`)
 
@@ -14,7 +14,7 @@ Ratio filtering reduced 8,324 raw SIFT matches to 126 candidate matches between 
 
 | Raw matches | Ratio-filtered matches |
 | --- | --- |
-| ![Raw](results/raw_matches.png) | ![Filtered](results/filtered_matches.png) |
+| ![Raw](raw_matches.png) | ![Filtered](filtered_matches.png) |
 
 ### Homography (`homography.py`)
 
@@ -22,7 +22,7 @@ Spatial keypoint filtering increased the RANSAC inlier ratio from 20.6% to 33.3%
 
 | Without spatial filtering | With spatial filtering |
 | --- | --- |
-| ![Pipeline A](results/homography_a.png) | ![Pipeline B](results/homography_b.png) |
+| ![Pipeline A](homography_a.png) | ![Pipeline B](homography_b.png) |
 
 ### Image Stitching (`image_stitching.py`)
 
@@ -30,6 +30,6 @@ Comparison of blending methods on overlapping photographs. Linear feathering pro
 
 | Simple averaging | Linear feathering |
 | --- | --- |
-| ![Averaging](results/averaging.png) | ![Feathering](results/feathering.png) |
+| ![Averaging](averaging.png) | ![Feathering](feathering.png) |
 
 *Results shown are from the original experiments. The portfolio scripts have since been reorganized and updated.*
