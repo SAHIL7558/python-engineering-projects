@@ -2,12 +2,12 @@
 
 Four Raspberry Pi exercises from ESSE 2220.
 
-| Script | Lab | Purpose |
-| --- | --- | --- |
-| `gpio_debounce.py` | Lab 2, Part 1 | Toggle an LED using a button callback; compare debounce intervals |
-| `led_battery_display.py` | Lab 2, Part 2 | Use an LED bar to represent an example battery percentage |
-| `joystick_control.py` | Lab 4 | Process analog joystick inputs, adjust scale and dead zone, and track a simulated 2D position |
-| `ultrasonic_distance.py` | Lab 5 | Measure distance and log time-stamped readings to CSV and TXT |
+| Script | Purpose |
+| --- | --- |
+| `gpio_debounce.py` | Toggle an LED using a button callback; compare debounce intervals |
+| `led_battery_display.py` | Use an LED bar to represent an example battery percentage |
+| `joystick_control.py` | Process analog joystick inputs, adjust scale and dead zone, and track a simulated 2D position |
+| `ultrasonic_distance.py` | Measure distance and log time-stamped readings to CSV and TXT |
 
 ## Run
 
