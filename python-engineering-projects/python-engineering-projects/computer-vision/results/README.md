@@ -22,7 +22,7 @@ Spatial keypoint filtering increased the RANSAC inlier ratio from 20.6% to 33.3%
 
 | Without spatial filtering | With spatial filtering |
 | --- | --- |
-| ![Pipeline A](homography_a.png) | ![Pipeline B](homography_b.png) |
+| ![Pipeline A](homography_a.PNH) | ![Pipeline B](homography_b.PNG) |
 
 ### Image Stitching (`image_stitching.py`)
 
@@ -30,6 +30,6 @@ Comparison of blending methods on overlapping photographs. Linear feathering pro
 
 | Simple averaging | Linear feathering |
 | --- | --- |
-| ![Averaging](averaging.png) | ![Feathering](feathering.png) |
+| ![Averaging](averaging.PNG) | ![Feathering](feathering.PNG) |
 
 *Results shown are from the original experiments. The portfolio scripts have since been reorganized and updated.*
