@@ -22,7 +22,7 @@ Spatial keypoint filtering increased the RANSAC inlier ratio from 20.6% to 33.3%
 
 | Without spatial filtering | With spatial filtering |
 | --- | --- |
-| ![Pipeline A](homography_a.PNH) | ![Pipeline B](homography_b.PNG) |
+| ![Pipeline A](homography_a.PNG) | ![Pipeline B](homography_b.PNG) |
 
 ### Image Stitching (`image_stitching.py`)
 
