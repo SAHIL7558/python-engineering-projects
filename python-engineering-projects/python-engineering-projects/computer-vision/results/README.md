@@ -6,7 +6,7 @@ Comparison of keypoints detected using SIFT and ORB.
 
 | SIFT | ORB |
 | --- | --- |
-| ![SIFT](sift_keypoints.PNG) | ![ORB](orb_keypoints.png) |
+| ![SIFT](sift_keypoints.PNG) | ![ORB](orb_keypoints.PNG) |
 
 ### Feature Matching (`feature_matching.py`)
 
