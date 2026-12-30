@@ -1,5 +1,10 @@
 # Results
 
-This directory is populated when the scripts run. No original screenshots or claimed output files are included in the starter portfolio.
+This directory contains representative results from the original computer vision coursework.
 
-For the final public portfolio, select a few permitted representative results, such as a SIFT/ORB comparison, a homography inlier comparison, and an image-stitching result. Update the project README with the specific inputs and settings used. Avoid including images or filenames that identify people or private coursework details.
+- Feature detection: SIFT and ORB keypoint comparisons.
+- Feature matching: raw and ratio-filtered satellite image matches.
+- Homography: comparison of RANSAC inliers with and without spatial filtering.
+- Image stitching: comparison of simple averaging and linear feathering.
+
+These images document the original lab results. The portfolio scripts have since been reorganized for readability and reproducibility.
