@@ -14,7 +14,7 @@ Ratio filtering reduced 8,324 raw SIFT matches to 126 candidate matches between 
 
 | Raw matches | Ratio-filtered matches |
 | --- | --- |
-| ![Raw](raw_matches.png) | ![Filtered](filtered_matches.png) |
+| ![Raw](raw_matches.PNG) | ![Filtered](filtered_matches.png) |
 
 ### Homography (`homography.py`)
 
